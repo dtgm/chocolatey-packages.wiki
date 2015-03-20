@@ -14,5 +14,7 @@ https://help.github.com/articles/github-flavored-markdown/#tables
 chocolatey<br />nupkg | debian<br />dpkg | gentoo<br />ebuild | fedora<br />rpm
 ---------- | ------ | ------ | ------
 ~~[arduinoide](https://chocolatey.org/packages/arduinoide)~~<br />[arduino](https://chocolatey.org/packages/arduino) | [arduino](https://packages.debian.org/stable/arduino) | [arduino](http://packages.gentoo.org/package/dev-embedded/arduino) | [arduino](http://mirrors.kernel.org/fedora/releases/21/Everything/x86_64/os/Packages/a/)
+~~[tdesktop](https://chocolatey.org/packages/tdesktop)~~<br />[telegram](https://chocolatey.org/packages/telegram) | [telegram](https://launchpad.net/~atareao/+archive/ubuntu/telegram) | [?](http://packages.gentoo.org/package/net-im/telegram) | [?](http://mirrors.kernel.org/fedora/releases/21/Everything/x86_64/os/Packages/t/)
+[n/a](https://chocolatey.org/packages/telegram-cli) | [?](https://launchpad.net/~atareao/+archive/ubuntu/telegram-cli) | [?](http://packages.gentoo.org/package/net-im/telegram-cli) | [telegram-cli](http://mirrors.kernel.org/fedora/releases/21/Everything/x86_64/os/Packages/t/)
 
 - - -

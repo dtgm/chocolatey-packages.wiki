@@ -1,6 +1,8 @@
 ### Linux
 
-#### Debian dpkg
+#### dpkg/apt-get
+
+##### Debian 
 
 Package system == dpkg
 
@@ -10,7 +12,9 @@ Package manager == apt-get, aptitude
 
 https://packages.debian.org, also https://www.debian.org/distrib/packages
 
-#### Gentoo portage/ebuild/emerge
+#### portage/ebuild/emerge
+
+##### Gentoo
 
 Package system == portage
 
@@ -29,7 +33,12 @@ Package format == rpm
 Package manager == yum
 
 http://rpmfusion.org/
-yum - Redhat/Fedora/CentOS
-SUSE/openSUSE
-Meego
-Mageia
+
+##### Redhat/Fedora/CentOS
+yum
+
+##### SUSE/openSUSE
+
+##### Meego
+
+##### Mageia

@@ -22,8 +22,6 @@ posh: `iex ((new-object net.webclient).DownloadString('https://chocolatey.org/in
 
 `taskschd.msc`
 
-C:\Windows\System32\cmd.exe
-/c C:\bin\ChocolateyPackageUpdater\ketarinupdate.cmd
+`C:\Windows\System32\cmd.exe /c C:\bin\ChocolateyPackageUpdater\ketarinupdate.cmd`
 
-powershell
--Noprofile -NoExit -ExecutionPolicy Bypass -File C:\dev\choco\git-auto-commit.ps1
+`powershell -Noprofile -NoExit -ExecutionPolicy Bypass -File C:\dev\choco\git-auto-commit.ps1`

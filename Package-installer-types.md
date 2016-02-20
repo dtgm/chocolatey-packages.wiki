@@ -1,5 +1,32 @@
 # Package installer types
 
+$silentArgs | Installer | Packages
+--- | --- | ---
+`/quiet /qn /norestart` | MSI | 32
+`/S` | NSIS | 142
+`/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-` | Inno Setup | 
+`/s` | InstallShield | 79
+`/s /v"/qn"` | InstallShield with MSI | 2
+`/s /f1"$issPath"` | InstallShield, requires uninstall.iss file |  
+`/s /a /s /sms /f1"$issPath"` | InstallShield`s PackagefortheWeb (PFTW), requires uninstall.iss file | 
+`$issPath = $true` | if using $issPath in silentArgs | 
+`/s` | Wise InstallMaster | 
+`-q` | Install4j | 3
+`-s -u` | Ghost | 
+` ` | IzPack, requires *.xml | 1
+` ` | jar | 
+` ` | runnable | 
+` ` | zip; runnable | 
+` ` | zip; installer | 
+` ` | 7z; runnable | 
+` ` | 7z; installer | 
+` ` | rar; runnable | 
+` ` | rar; installer | 
+` ` | AutoHotKey (AHK) | 49
+
+Note that some installers, in addition to the silentArgs above, may also need assistance of an input macro script like AHK to achieve silence. 
+
+
 https://github.com/dtgm/chocolatey-packages/blob/master/automatic/template-all/tools/chocolateyUninstall.ps1#L82-L98
 ```
 $silentArgs = '/quiet /qn /norestart'  # MSI

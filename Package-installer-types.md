@@ -26,6 +26,22 @@ $silentArgs | Installer | Packages
 
 Note that some installers, in addition to the silentArgs above, may also need assistance of an input macro script like AHK to achieve silence. 
 
+Pkg | Helper
+--- | ---
+466 | Install-ChocolateyZipPackage
+298 | Install-ChocolateyPackage
+55 | Get-ChocolateyWebFile
+28 | Get-CheckSumValid
+26 | Get-ProcessorBits
+25 | Get-ChocolateyUnzip
+15 | Install-ChocolateyPath
+15 | Install-ChocolateyInstallPackage
+10 | Start-ChocolateyProcessAsAdmin
+6 | Write-ChocolateySuccess
+6 | Write-ChocolateyFailure
+3 | Get-FileName
+2 | Install-ChocolateyDesktopLink
+2 | Install-BinFile
 
 https://github.com/dtgm/chocolatey-packages/blob/master/automatic/template-all/tools/chocolateyUninstall.ps1#L82-L98
 ```

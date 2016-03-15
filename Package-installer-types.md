@@ -4,8 +4,8 @@ $silentArgs | Installer | Packages
 --- | --- | ---
 `/quiet /qn /norestart` | MSI | 32
 `/S` | NSIS | 142
-`/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-` | Inno Setup | 
-`/s` | InstallShield | 79
+`/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-` | Inno Setup | 79
+`/s` | InstallShield | 
 `/s /v"/qn"` | InstallShield with MSI | 2
 `/s /f1"$issPath"` | InstallShield, requires uninstall.iss file |  
 `/s /a /s /sms /f1"$issPath"` | InstallShield`s PackagefortheWeb (PFTW), requires uninstall.iss file | 

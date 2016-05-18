@@ -114,8 +114,10 @@ xna31
 
 `$ for i in $(grep -lri 'Get-ItemProperty' */tools/* | cut -d'/' -f1); do file=$(ls $i/*.nuspec | cut -d'/' -f2); echo ${file%.*}; done >> /tmp/list`
 
-`$ wc -l /tmp/list`
+```
+$ wc -l /tmp/list
 728 /tmp/list
+```
 
 ```
 $ cat /tmp/list

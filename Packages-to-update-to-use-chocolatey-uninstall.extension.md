@@ -1,4 +1,6 @@
-### Using old template https://github.com/chocolatey/choco/blob/7ef16d6003dd3c689156af20d3ce329c85d1cd76/src/chocolatey/infrastructure.app/templates/ChocolateyUninstallTemplate.cs#L57-L63
+### Using old template 
+
+https://github.com/chocolatey/choco/blob/7ef16d6003dd3c689156af20d3ce329c85d1cd76/src/chocolatey/infrastructure.app/templates/ChocolateyUninstallTemplate.cs#L57-L63
 
 `$ for i in $(grep -lri 'machine_key6432' */tools/* | cut -d'/' -f1); do file=$(ls $i/*.nuspec | cut -d'/' -f2); echo ${file%.*}; done`
 

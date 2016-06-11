@@ -496,3 +496,54 @@ Of those pkgs containing a hyphen (660), the following is the frequency string a
       1 -10.0
       1 -10
       1 -0.9.2
+
+Disappointed at 
+
+  9 -x86  
+  8 -x64
+
+To expand to look for pkgs that contain `-x86` anywhere in ID, the number jumps to 20 for each. A total of 40 poor IDs.
+
+`-x86`
+* vim-x86
+* vim-x86.install
+* vim-x86.portable
+* ActivePerl-EqEmu-x86
+* ffdshow-x86_32
+* MSAccess2010-redist-x86
+* MSSyncFramework21-sdk-x86
+* openni-x86
+* python-x86_32
+* python2-x86_32
+* python3-x86_32
+* qt-creator-x86
+* qt-sdk-android-x86
+* qt-sdk-windows-x86-mingw_opengl
+* qt-sdk-windows-x86-msvc2010_opengl
+* qt-sdk-windows-x86-msvc2012_opengl
+* qt-sdk-windows-x86-msvc2013
+* qt-sdk-windows-x86-msvc2013_opengl
+* qt-sdk-windowsrt-x86
+* qtbinpatcher-x86
+
+`-x64`
+* vim-x64
+* vim-x64.install
+* vim-x64.portable
+* google-chrome-x64
+* MSAccess2010-redist-x64
+* MSFilterPack2-redist-x64
+* openni-x64
+* opsview-agent-x64
+* qt-creator-x64
+* qt-sdk-windows-x64-mingw_seh
+* qt-sdk-windows-x64-mingw_sjlj
+* qt-sdk-windows-x64-mingw_opengl_seh
+* qt-sdk-windows-x64-mingw_opengl_sjlj
+* qt-sdk-windows-x64-msvc2008
+* qt-sdk-windows-x64-msvc2008_opengl
+* qt-sdk-windows-x64-msvc2010
+* qt-sdk-windows-x64-msvc2010_opengl
+* qt-sdk-windows-x64-msvc2012
+* qt-sdk-windows-x64-msvc2012_opengl
+* qtbinpatcher-x64
